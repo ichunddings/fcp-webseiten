@@ -1,16 +1,17 @@
 # Fischer Consulting Partner
 
-> Marketingberatung, IT-Beratung und Software nach Maß aus Berlin. Für Selbstständige, Mittelstand und große Unternehmen.
+> Marketingberatung, IT-Beratung, Software nach Maß und KI-Lösungen aus Berlin. Für Selbstständige, Mittelstand und große Unternehmen.
 
 Anschrift: Fischer Consulting Partner, Dain Fischer, Reichenberger Straße 103, 10999 Berlin. E-Mail: kontakt@fcpartner.de
 
 ## Seiten
 
-- [Start](https://fcpartner.de/): Marketingberatung, IT-Beratung und Software nach Maß aus Berlin. Für Selbstständige, Mittelstand und große Unternehmen.
-- [Leistungen](https://fcpartner.de/leistungen/): Was Fischer Consulting Partner macht: Marketingberatung, Strategie, Kampagnen, IT-Beratung sowie Apps, Tools und Webseiten nach Maß.
+- [Start](https://fcpartner.de/): Marketingberatung, IT-Beratung, Software nach Maß und KI-Lösungen aus Berlin. Für Selbstständige, Mittelstand und große Unternehmen.
+- [Leistungen](https://fcpartner.de/leistungen/): Was Fischer Consulting Partner macht: Marketingberatung, Strategie, Kampagnen, IT-Beratung, Apps, Tools und Webseiten nach Maß sowie KI-Lösungen.
 - [Marketingberatung](https://fcpartner.de/leistungen/marketingberatung/): Marketingberatung aus Berlin: Strategie, Marke und Design, SEO, Social Media, Werbekampagnen und E-Mail-Marketing. Auf Wunsch mit Umsetzung.
 - [IT-Beratung](https://fcpartner.de/leistungen/it-beratung/): IT-Beratung aus Berlin: IT-Strategie, Softwareauswahl, Prozessautomatisierung, Cloud, IT-Sicherheit und Schulung. Auf Wunsch mit Umsetzung.
 - [Software nach Maß](https://fcpartner.de/leistungen/software-nach-mass/): Software nach Maß aus Berlin: Anwendungen, Apps für iOS und Android, Webseiten und Onlineshops, von der Konzeption bis zur Wartung.
+- [KI-Lösungen](https://fcpartner.de/leistungen/ki-loesungen/): KI-Lösungen aus Berlin: lokal auf Ihren eigenen Geräten, als Weblösung oder als Prompts für jeden Anlass, auf Wunsch mit Schulung.
 - [Für wen](https://fcpartner.de/fuer-wen/): Für Einzelne, Selbstständige, Mittelstand und große Unternehmen: Fischer Consulting Partner richtet sich nach Ihrer Größe.
 - [Über uns](https://fcpartner.de/ueber-uns/): Fischer Consulting Partner aus Berlin: über zehn Jahre Marketing, dazu IT-Lösungen und eigene Programmierung. So läuft ein Projekt.
 - [Häufige Fragen](https://fcpartner.de/haeufige-fragen/): Antworten auf häufige Fragen: für wen wir arbeiten, ob wir beraten und umsetzen, was nach Ihrer Anfrage passiert und was mit Ihren Daten geschieht.
@@ -46,13 +47,21 @@ Anschrift: Fischer Consulting Partner, Dain Fischer, Reichenberger Straße 103, 
 - Integration und Datenübernahme: Wir verbinden die neue Lösung mit bestehenden Systemen und übernehmen vorhandene Daten.
 - Tests, Einführung und Wartung: Wir prüfen die Funktionen, veröffentlichen die Lösung und beheben nach dem Start Fehler, spielen Updates ein und ergänzen Funktionen.
 
+### KI-Lösungen
+- Lokale KI-Lösungen: Wir richten KI ein, die auf Ihren eigenen Rechnern oder Servern läuft. Ihre Daten bleiben im Haus.
+- KI als Weblösung: Wir entwickeln KI-Lösungen, die als Webanwendung laufen und im Browser genutzt werden.
+- Prompts nach Anliegen: Egal, worum es geht: Sie schildern Ihr Anliegen, wir schreiben passende Prompts dafür.
+- Prompt-Pakete für Teams: Wir stellen für Ihr Team eine Sammlung von Prompts für wiederkehrende Aufgaben zusammen.
+- Schulung zum Umgang mit KI: Wir zeigen Ihren Mitarbeitenden, wie sie KI und Prompts im Alltag selbst nutzen.
+
 ## English
 
-- [Home](https://fcpartner.de/en/): Marketing consulting, IT consulting and custom software from Berlin. For the self-employed, mid-sized businesses and large companies.
-- [Services](https://fcpartner.de/en/services/): What Fischer Consulting Partner does: marketing consulting, strategy, campaigns, IT consulting, and custom apps, tools and websites.
+- [Home](https://fcpartner.de/en/): Marketing consulting, IT consulting, custom software and AI solutions from Berlin. For the self-employed, mid-sized businesses and large companies.
+- [Services](https://fcpartner.de/en/services/): What Fischer Consulting Partner does: marketing consulting, strategy, campaigns, IT consulting, custom apps, tools and websites, and AI solutions.
 - [Marketing consulting](https://fcpartner.de/en/services/marketing-consulting/): Marketing consulting from Berlin: strategy, brand and design, SEO, social media, advertising campaigns and email marketing. Implementation on request.
 - [IT consulting](https://fcpartner.de/en/services/it-consulting/): IT consulting from Berlin: IT strategy, software selection, process automation, cloud, IT security and training. Implementation on request.
 - [Custom software](https://fcpartner.de/en/services/custom-software/): Custom software from Berlin: applications, apps for iOS and Android, websites and online shops, from concept to maintenance.
+- [AI solutions](https://fcpartner.de/en/services/ai-solutions/): AI solutions from Berlin: local on your own devices, as a web solution or as prompts for any occasion, with training on request.
 - [Who we serve](https://fcpartner.de/en/who-we-serve/): For individuals, the self-employed, mid-sized businesses and large companies: Fischer Consulting Partner adapts to your size.
 - [About us](https://fcpartner.de/en/about/): Fischer Consulting Partner from Berlin: over ten years in marketing, plus IT solutions and in-house programming. How a project works.
 - [FAQ](https://fcpartner.de/en/faq/): Answers to common questions: who we work for, whether we advise and carry out, what happens after your inquiry and what happens to your data.

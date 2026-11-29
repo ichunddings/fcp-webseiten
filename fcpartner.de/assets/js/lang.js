@@ -1,9 +1,9 @@
 (function () {
   'use strict';
   try {
-    var M = {"/":"/en/","/leistungen/":"/en/services/","/leistungen/marketingberatung/":"/en/services/marketing-consulting/","/leistungen/it-beratung/":"/en/services/it-consulting/","/leistungen/software-nach-mass/":"/en/services/custom-software/","/fuer-wen/":"/en/who-we-serve/","/ueber-uns/":"/en/about/","/haeufige-fragen/":"/en/faq/","/kontakt/":"/en/contact/","/impressum/":"/en/legal-notice/","/datenschutz/":"/en/privacy/"}, en = M[location.pathname];
+    var M = {"/":"/en/","/leistungen/":"/en/services/","/leistungen/marketingberatung/":"/en/services/marketing-consulting/","/leistungen/it-beratung/":"/en/services/it-consulting/","/leistungen/software-nach-mass/":"/en/services/custom-software/","/leistungen/ki-loesungen/":"/en/services/ai-solutions/","/fuer-wen/":"/en/who-we-serve/","/ueber-uns/":"/en/about/","/haeufige-fragen/":"/en/faq/","/kontakt/":"/en/contact/","/impressum/":"/en/legal-notice/","/datenschutz/":"/en/privacy/"}, en = M[location.pathname];
     if (!en) return;
-    /* ausdrückliche Wahl über den Umschalter (?sprache=de): bleiben, Adresse säubern */
+    /* ausdrücklich Wahl über den Umschalter (?sprache=de): bleiben, Adresse säubern */
     var qs = new URLSearchParams(location.search);
     if (qs.get('sprache') === 'de') {
       qs.delete('sprache');
