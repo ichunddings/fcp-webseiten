@@ -439,4 +439,41 @@ dialog h2,dialog .dlg-note,dialog form{flex:none}
 .area-list li:first-child{padding-top:0}
 .area-list li:last-child{border-bottom:0}
 @media (min-width:860px){.grp{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(40px,6vw,96px)}}
+/* Die vier Bausteine oben auf "Leistungen": anklickbare Kacheln im Stil der Startseite */
+.intro+.bst{margin-top:calc(-1*clamp(24px,5vw,72px))}
+.bst{position:relative;padding-block:0 clamp(28px,4.4vw,60px)}
+.bst-grid{display:grid;gap:clamp(12px,1.6vw,20px)}
+.bst .tile{min-height:clamp(250px,46vw,310px);padding-bottom:clamp(86px,9vw,96px)}   /* unten Platz für den Pfeil */
+.bst .t-glass{padding-right:clamp(20px,2.4vw,30px)}
+.bst .t-h{font-size:clamp(1.55rem,1.1rem + 1.3vw,2.2rem);overflow-wrap:break-word}
+.bst .t-p{max-width:34ch}
+/* Handy (Hauptnutzung): flache Kacheln, Pfeil in der Titelzeile, damit mehrere Bausteine gleich im Bild stehen */
+@media (max-width:719px){
+  .bst .tile{min-height:0;padding-bottom:clamp(10px,1.2vw,16px)}
+  .bst .t-glass{padding:14px 18px 18px 20px}
+  .bst .t-h{font-size:1.45rem;line-height:1.1;padding-right:46px}
+  .bst .t-p{max-width:none;margin-top:10px;font-size:15px;line-height:1.45}   /* Pfeil endet über der ersten Textzeile */
+  .bst .t-go{top:24px;right:24px;bottom:auto;width:34px;height:34px}
+  .bst .t-go svg{width:17px;height:17px}
+}
+/* Handy und Touch: Tippflächen mindestens 44 px hoch (Fußzeile, kleine Buttons, Größenauswahl auf "Für wen") */
+@media (pointer:coarse),(max-width:759px){
+  .foot nav,.foot-legal{gap:0 22px}
+  .foot nav a,.foot-legal a,.foot-legal button{display:inline-flex;align-items:center;min-height:44px}
+  .btn-sm{height:44px}
+  .sn-btn{min-height:44px}
+}
+@media (max-width:759px){
+  /* Punkte so breit wie die Zeile hergibt (bei 320 px knapp 31, ab etwa 390 px 44 px) */
+  .sn-btn:not(.cur){width:clamp(30px,calc((100vw - 24px - 18px - 152px)/4),44px);height:44px}
+}
+@media (min-width:720px){.bst-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* breit: alle vier nebeneinander, damit sie beim Öffnen der Seite fast ganz im Bild stehen */
+@media (min-width:1200px){
+  .bst-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .bst .tile{min-height:340px}
+  .bst .t-h{font-size:clamp(1.4rem,.4rem + 1.2vw,1.75rem);overflow-wrap:anywhere}
+  .bst .t-glass{padding:clamp(18px,1.6vw,24px)}
+  .bst .t-p{font-size:15px}
+}
 @media (min-width:860px){.foot{grid-template-columns:minmax(0,.85fr) minmax(0,1.5fr) auto}}   /* sechs Links im Fußbereich: mehr Platz für die Navigation */
